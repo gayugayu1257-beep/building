@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="stylesignup.css">
+</head>
+<body>
+
+  <div class="signup-container">
+    <!-- Logo (link to home) -->
+    <a href="index.html" class="logo">
+      <img src="images/logo2.png" alt="Logo">
+    </a>
+
+    <!-- Left Image -->
+    <div class="signup-image">
+      <img src="images/Rectangle 39.png" alt="Construction illustration">
+    </div>
+
+    <div class="signup-form">
+      <h2>Sign up</h2>
+      <form onsubmit="return redirectToHome(event)">
+        <label>Username</label>
+        <input type="text" placeholder="Enter username" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter email" required>
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter password" required>
+
+        <label>Confirm Password</label>
+        <input type="password" placeholder="Confirm password" required>
+
+        <div class="checkbox">
+          <input type="checkbox" id="terms" required>
+          <label for="terms">I have read the Terms of Service</label>
+        </div>
+
+        <button type="submit">Register</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    
+    function redirectToHome(event) {
+      event.preventDefault();
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>
